@@ -8,25 +8,25 @@ export function GET() {
       style={{
         width: "100%",
         height: "100%",
-        background: "#111511",
-        color: "#f3f0e8",
+        background: "#151d1e",
+        color: "#edf2ea",
         display: "flex",
         flexDirection: "column",
         justifyContent: "center",
         padding: "70px 84px",
-        border: "2px solid #3b4b3b",
+        border: "2px solid #344344",
       }}
     >
       <div
         style={{
           display: "flex",
-          color: "#b9ed98",
+          color: "#a5e8c4",
           fontSize: 23,
           letterSpacing: 5,
           marginBottom: 25,
         }}
       >
-        KLEVERT OPEE / SOFTWARE ENGINEER
+        $ whoami
       </div>
       <div
         style={{
@@ -37,24 +37,22 @@ export function GET() {
           lineHeight: 1,
         }}
       >
-        I ENGINEER
+        Klevert Opee_
       </div>
       <div
         style={{
           display: "flex",
-          color: "#b9ed98",
-          fontSize: 105,
-          fontWeight: 700,
-          letterSpacing: -8,
-          lineHeight: 1,
+          color: "#a5e8c4",
+          fontSize: 38,
+          marginTop: 20,
         }}
       >
-        WHAT’S NEXT.
+        Senior Software Engineer
       </div>
       <div
         style={{
           display: "flex",
-          color: "#c8ccc0",
+          color: "#b1bfbd",
           fontSize: 25,
           marginTop: 35,
         }}
