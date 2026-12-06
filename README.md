@@ -1,6 +1,8 @@
 # Klevert Opee · Engineering portfolio
 
-A minimal Next.js profile with a short introduction and links to GitHub, LinkedIn, and email. The homepage lives in `src/app/page.js`, the palette in `src/app/globals.css`, and contact details in `src/lib/site.js`.
+A single-page Next.js portfolio presented as an XP-inspired desktop. The application registry and window state live in `src/components/desktop.jsx`; project content and contact details live in `src/content/projects.js` and `src/lib/site.js`.
+
+Double-click a desktop shortcut (or tap on touch devices) to open it. On a keyboard, focus a shortcut and press Enter. Use the taskbar to switch between open applications. Focus a window title and use Alt + arrow keys to move it, or Alt + Shift + arrow keys to resize it. Alt + F4 closes the focused window.
 
 ## Run locally
 
